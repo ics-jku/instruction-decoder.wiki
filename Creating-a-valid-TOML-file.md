@@ -1,5 +1,3 @@
-# Creating a valid TOML file
-
 required entries:
 - `set` type `string`, the name of the Instruction Set, currently unused
 - `width` type `integer`, the width of an instruction defined by the set, in bits, used by the decoder to filter which set to search for a valid instruction in
